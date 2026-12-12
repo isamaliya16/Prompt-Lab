@@ -1,0 +1,17 @@
+# Secrets - never commit these
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Big files: download the dataset yourself (see README), link your video
+data/airline_tweets.csv
+video/*.mp4
+video/*.mov
+
+# Fake demo-mode results
+experiments/DEMO_*
