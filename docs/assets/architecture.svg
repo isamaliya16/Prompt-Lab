@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 200" width="100%" role="img" aria-label="How Prompt Lab works">
+  <rect width="990" height="200" rx="18" fill="#FFFFFF" stroke="#CFE2F7"/>
+  <text x="495" y="40" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#24364B">How Prompt Lab works</text>
+  <line x1="30" y1="110" x2="960" y2="110" stroke="#7FB3E6" stroke-width="3" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="1.5s" repeatCount="indefinite"/>
+  </line>
+  <rect x="20" y="75" width="135" height="70" rx="12" fill="#EAF3FC" stroke="#7FB3E6" stroke-width="2"/>
+  <text x="87" y="107" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="14" font-weight="700" fill="#24364B">Tweet</text>
+  <text x="87" y="127" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">or prompt</text>
+  <rect x="185" y="75" width="135" height="70" rx="12" fill="#DFF5E6" stroke="#7FB3E6" stroke-width="2"/>
+  <text x="252" y="107" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="14" font-weight="700" fill="#24364B">Prompt builder</text>
+  <text x="252" y="127" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">5 techniques</text>
+  <rect x="350" y="75" width="135" height="70" rx="12" fill="#FFF6D9" stroke="#7FB3E6" stroke-width="2"/>
+  <text x="417" y="107" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="14" font-weight="700" fill="#24364B">Gemini</text>
+  <text x="417" y="127" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">MODEL_ID</text>
+  <rect x="515" y="75" width="135" height="70" rx="12" fill="#F3ECFA" stroke="#7FB3E6" stroke-width="2"/>
+  <text x="582" y="107" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="14" font-weight="700" fill="#24364B">Label parser</text>
+  <text x="582" y="127" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="11" fill="#4A6078">negative / neutral / positive</text>
+  <rect x="680" y="75" width="135" height="70" rx="12" fill="#EAF3FC" stroke="#7FB3E6" stroke-width="2"/>
+  <text x="747" y="107" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="14" font-weight="700" fill="#24364B">App + Notebook</text>
+  <text x="747" y="127" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">Streamlit, Jupyter</text>
+  <rect x="845" y="75" width="135" height="70" rx="12" fill="#DFF5E6" stroke="#7FB3E6" stroke-width="2"/>
+  <text x="912" y="107" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="14" font-weight="700" fill="#24364B">Saved files</text>
+  <text x="912" y="127" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">data/ + experiments/</text>
+  <circle r="7" cy="110" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
+    <animate attributeName="cx" values="30;950" dur="6s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="7" cy="110" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
+    <animate attributeName="cx" values="30;950" dur="6s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="7" cy="110" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
+    <animate attributeName="cx" values="30;950" dur="6s" begin="4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="495" y="180" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="14" fill="#4A6078">Your key stays in .env and is never sent anywhere except to Google.</text>
+</svg>

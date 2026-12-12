@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="100%" role="img" aria-label="Accuracy and macro-F1 of the five prompting techniques">
+  <rect width="760" height="340" rx="18" fill="#FFFFFF" stroke="#CFE2F7"/>
+  <text x="380" y="34" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="20" font-weight="700" fill="#24364B">Prompting techniques on 30 held-out tweets</text>
+  <rect x="270" y="46" width="12" height="12" rx="3" fill="#7FB3E6"/><text x="288" y="57" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="13" fill="#24364B">Accuracy</text>
+  <rect x="370" y="46" width="12" height="12" rx="3" fill="#9ED9B5"/><text x="388" y="57" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="13" fill="#24364B">Macro-F1</text>
+  <line x1="60" y1="270" x2="730" y2="270" stroke="#E3EBF4"/><text x="52" y="274" text-anchor="end" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">0</text><line x1="60" y1="220.0" x2="730" y2="220.0" stroke="#E3EBF4"/><text x="52" y="224.0" text-anchor="end" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">0.25</text><line x1="60" y1="170.0" x2="730" y2="170.0" stroke="#E3EBF4"/><text x="52" y="174.0" text-anchor="end" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">0.5</text><line x1="60" y1="120.0" x2="730" y2="120.0" stroke="#E3EBF4"/><text x="52" y="124.0" text-anchor="end" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">0.75</text><line x1="60" y1="70.0" x2="730" y2="70.0" stroke="#E3EBF4"/><text x="52" y="74.0" text-anchor="end" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">1.0</text>
+  <rect x="85" y="143.4" width="38" height="126.6" rx="4" fill="#7FB3E6">
+    <animate attributeName="height" values="0;0;126.6;126.6" keyTimes="0;0.000;0.333;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;143.4;143.4" keyTimes="0;0.000;0.333;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="104" y="137.4" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.63
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.333;0.453;1" dur="2.4s" fill="freeze"/>
+  </text>
+  <rect x="127" y="149.6" width="38" height="120.4" rx="4" fill="#9ED9B5">
+    <animate attributeName="height" values="0;0;120.4;120.4" keyTimes="0;0.033;0.367;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;149.6;149.6" keyTimes="0;0.033;0.367;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="146" y="143.6" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.60
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.367;0.487;1" dur="2.4s" fill="freeze"/>
+  </text><text x="125" y="292" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="13" fill="#24364B">zero shot</text>
+  <rect x="215" y="130.0" width="38" height="140.0" rx="4" fill="#7FB3E6">
+    <animate attributeName="height" values="0;0;140.0;140.0" keyTimes="0;0.062;0.396;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;130.0;130.0" keyTimes="0;0.062;0.396;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="234" y="124.0" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.70
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.396;0.516;1" dur="2.4s" fill="freeze"/>
+  </text>
+  <rect x="257" y="132.8" width="38" height="137.2" rx="4" fill="#9ED9B5">
+    <animate attributeName="height" values="0;0;137.2;137.2" keyTimes="0;0.096;0.429;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;132.8;132.8" keyTimes="0;0.096;0.429;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="276" y="126.8" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.69
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.429;0.549;1" dur="2.4s" fill="freeze"/>
+  </text><text x="255" y="292" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="13" fill="#24364B">one shot</text>
+  <rect x="345" y="130.0" width="38" height="140.0" rx="4" fill="#7FB3E6">
+    <animate attributeName="height" values="0;0;140.0;140.0" keyTimes="0;0.125;0.458;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;130.0;130.0" keyTimes="0;0.125;0.458;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="364" y="124.0" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.70
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.458;0.578;1" dur="2.4s" fill="freeze"/>
+  </text>
+  <rect x="387" y="132.8" width="38" height="137.2" rx="4" fill="#9ED9B5">
+    <animate attributeName="height" values="0;0;137.2;137.2" keyTimes="0;0.158;0.492;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;132.8;132.8" keyTimes="0;0.158;0.492;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="406" y="126.8" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.69
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.492;0.612;1" dur="2.4s" fill="freeze"/>
+  </text><text x="385" y="292" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="13" fill="#24364B">few shot</text>
+  <rect x="475" y="130.0" width="38" height="140.0" rx="4" fill="#7FB3E6">
+    <animate attributeName="height" values="0;0;140.0;140.0" keyTimes="0;0.188;0.521;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;130.0;130.0" keyTimes="0;0.188;0.521;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="494" y="124.0" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.70
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.521;0.641;1" dur="2.4s" fill="freeze"/>
+  </text>
+  <rect x="517" y="133.2" width="38" height="136.8" rx="4" fill="#9ED9B5">
+    <animate attributeName="height" values="0;0;136.8;136.8" keyTimes="0;0.221;0.554;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;133.2;133.2" keyTimes="0;0.221;0.554;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="536" y="127.2" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.68
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.554;0.674;1" dur="2.4s" fill="freeze"/>
+  </text><text x="515" y="292" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="13" fill="#24364B">role json</text>
+  <rect x="605" y="143.4" width="38" height="126.6" rx="4" fill="#7FB3E6">
+    <animate attributeName="height" values="0;0;126.6;126.6" keyTimes="0;0.250;0.583;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;143.4;143.4" keyTimes="0;0.250;0.583;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="624" y="137.4" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.63
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.583;0.703;1" dur="2.4s" fill="freeze"/>
+  </text>
+  <rect x="647" y="150.0" width="38" height="120.0" rx="4" fill="#9ED9B5">
+    <animate attributeName="height" values="0;0;120.0;120.0" keyTimes="0;0.283;0.617;1" dur="2.4s" fill="freeze"/>
+    <animate attributeName="y" values="270;270;150.0;150.0" keyTimes="0;0.283;0.617;1" dur="2.4s" fill="freeze"/>
+  </rect>
+  <text x="666" y="144.0" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#24364B">0.60
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.617;0.737;1" dur="2.4s" fill="freeze"/>
+  </text><text x="645" y="292" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="13" fill="#24364B">chain of thought</text>
+  <text x="380" y="320" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">One tweet = 3.3 points, so small gaps between techniques are noise.</text>
+</svg>
