@@ -1,0 +1,5 @@
+parameter,value,runs_ok,unique_outputs,avg_jaccard,error
+top_k,1,5,3,0.45,
+top_k,10,5,2,0.673,
+top_k,40,5,3,0.39,
+top_k,100,5,4,0.231,

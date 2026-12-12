@@ -1,0 +1,6 @@
+parameter,value,runs_ok,unique_outputs,avg_jaccard,error
+temperature,0.0,5,2,0.733,
+temperature,0.5,5,4,0.311,
+temperature,1.0,5,3,0.429,
+temperature,1.5,5,3,0.473,
+temperature,2.0,5,3,0.44,

@@ -1,0 +1,20 @@
+model,prompt,answer,seconds,tokens,error
+gemini-3.5-flash-lite,Explain what a token is to a 12 year old,"Think of a token like a single piece of puzzle or a tiny word-chunk that computers use to read and understand sentences. When you type something, the ",1.01,67,
+gemini-3.6-flash,Explain what a token is to a 12 year old,"A token is a tiny piece of text—like a single word, part of a word, or even a punctuation mark—that a computer uses to process language. Think of toke",9.3,665,
+gemini-3.5-flash-lite,Write a Python function that checks if a,"Here is a simple and efficient Python function to check if a word is a palindrome:
+
+```python
+def is_palindrome(word):
+    # Convert to lowercase to m",1.15,250,
+gemini-3.6-flash,Write a Python function that checks if a,"Here is the cleanest and most standard way to write this in Python using string slicing:
+
+```python
+def is_palindrome(word: str) -> bool:
+    # Conver",11.88,1222,
+gemini-3.5-flash-lite,Give three tips to write a good prompt.,"Here are three essential tips to write a good prompt:
+
+1. **Be specific and clear:** Vague prompts yield vague answers. Instead of asking, *""Tell me a",1.34,237,
+gemini-3.6-flash,Give three tips to write a good prompt.,"Here are three essential tips for writing a good prompt:
+
+### 1. Be Specific and Provide Context
+Avoid vague instructions. Give the AI the necessary b",6.39,881,

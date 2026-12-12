@@ -1,0 +1,9 @@
+tweet_id,text,true,pred,why_wrong
+569631350304731136,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.,neutral,negative,Quoted text may have confused the model.
+569125454684278785,@JetBlue going to San Juan!,neutral,positive,Friendly wording was mistaken for positive sentiment.
+569667401769459712,@SouthwestAir Tell me the secrets to flying high #RedCarpet,neutral,positive,Flight information was mistaken for negative sentiment.
+569983750798516225,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do.",neutral,positive,Excitement about travel was mistaken for positive sentiment.
+568641342869544960,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken,positive,neutral,The model misunderstood the indirect message.
+569603962233622528,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries",positive,negative,Sarcasm or context may have caused confusion.
+567713338873118722,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?,positive,neutral,The word 'thanks' was interpreted without considering the complaint.
+568029222574407680,@USAirways we are boarding now but have yet to depart.  Thanks for the response.,positive,negative,The model misunderstood the sarcastic wording.

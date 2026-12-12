@@ -1,0 +1,254 @@
+technique,tweet_id,true,pred,raw_reply,input_tokens,output_tokens,total_tokens,seconds,error
+zero_shot,569913595762311168,negative,negative,Negative,71,1,72,0.63,
+zero_shot,570215234088116224,negative,negative,Negative,60,1,61,0.52,
+zero_shot,568526349565972480,negative,negative,Negative,55,1,56,0.64,
+zero_shot,568796449863028736,negative,negative,Negative,61,1,62,0.6,
+zero_shot,568213769798578176,negative,negative,Negative,56,1,57,0.57,
+zero_shot,568177521327509504,negative,negative,Negative,47,1,48,0.74,
+zero_shot,569226248393662464,negative,negative,Negative,52,1,53,0.93,
+zero_shot,569555411998613505,negative,negative,Negative,45,1,46,0.65,
+zero_shot,570184083692658688,negative,negative,Negative,42,1,43,0.66,
+zero_shot,568701051903336448,negative,negative,Negative,57,1,58,0.65,
+zero_shot,569947476830101504,neutral,neutral,Neutral,60,1,61,0.57,
+zero_shot,568077686507229184,neutral,neutral,Neutral,54,1,55,0.6,
+zero_shot,568057346607460354,neutral,negative,Negative,53,1,54,0.6,
+zero_shot,569104886119297024,neutral,positive,Positive,73,1,74,0.53,
+zero_shot,569631350304731136,neutral,negative,Negative,63,1,64,0.62,
+zero_shot,569125454684278785,neutral,positive,Positive,33,1,34,0.61,
+zero_shot,568011935347838977,neutral,neutral,Neutral,66,1,67,0.54,
+zero_shot,569667401769459712,neutral,positive,Positive,41,1,42,0.54,
+zero_shot,569983750798516225,neutral,positive,Positive,51,1,52,0.56,
+zero_shot,567799665061576704,neutral,neutral,Neutral,59,1,60,0.58,
+zero_shot,568641342869544960,positive,negative,Negative,45,1,46,0.56,
+zero_shot,568561924985782272,positive,positive,Positive,42,1,43,0.58,
+zero_shot,567828603976597504,positive,positive,Positive,56,1,57,0.51,
+zero_shot,569603962233622528,positive,negative,Negative,57,1,58,0.63,
+zero_shot,569662906842750976,positive,positive,Positive,64,1,65,0.74,
+zero_shot,567713338873118722,positive,neutral,Neutral,42,1,43,1.02,
+zero_shot,568929652003217409,positive,positive,Positive,43,1,44,0.75,
+zero_shot,569676304154554368,positive,positive,Positive,52,1,53,0.52,
+zero_shot,568029222574407680,positive,neutral,Neutral,45,1,46,1.01,
+zero_shot,568799486392143872,positive,positive,Positive,50,1,51,1.86,
+one_shot,569913595762311168,negative,negative,Negative,113,1,114,0.57,
+one_shot,570215234088116224,negative,negative,Negative,102,1,103,0.52,
+one_shot,568526349565972480,negative,negative,Negative,97,1,98,0.65,
+one_shot,568796449863028736,negative,negative,Negative,103,1,104,0.57,
+one_shot,568213769798578176,negative,negative,Negative,98,1,99,0.52,
+one_shot,568177521327509504,negative,negative,negative,89,1,90,0.53,
+one_shot,569226248393662464,negative,negative,Negative,94,1,95,0.59,
+one_shot,569555411998613505,negative,negative,Negative,87,1,88,0.57,
+one_shot,570184083692658688,negative,negative,Negative,84,1,85,0.6,
+one_shot,568701051903336448,negative,negative,negative,99,1,100,0.76,
+one_shot,569947476830101504,neutral,positive,Positive,102,1,103,0.56,
+one_shot,568077686507229184,neutral,neutral,Neutral,96,1,97,0.53,
+one_shot,568057346607460354,neutral,negative,Negative,95,1,96,0.62,
+one_shot,569104886119297024,neutral,positive,Positive,115,1,116,0.84,
+one_shot,569631350304731136,neutral,negative,Negative,105,1,106,0.61,
+one_shot,569125454684278785,neutral,positive,Positive,75,1,76,0.52,
+one_shot,568011935347838977,neutral,neutral,Neutral,108,1,109,0.54,
+one_shot,569667401769459712,neutral,positive,Positive,83,1,84,0.54,
+one_shot,569983750798516225,neutral,positive,Positive,93,1,94,0.47,
+one_shot,567799665061576704,neutral,neutral,Neutral,101,1,102,0.45,
+one_shot,568641342869544960,positive,negative,Negative,87,1,88,0.49,
+one_shot,568561924985782272,positive,positive,Positive,84,1,85,0.51,
+one_shot,567828603976597504,positive,positive,Positive,98,1,99,0.54,
+one_shot,569603962233622528,positive,negative,Negative,99,1,100,0.86,
+one_shot,569662906842750976,positive,positive,Positive,106,1,107,0.62,
+one_shot,567713338873118722,positive,neutral,Neutral,84,1,85,2.58,
+one_shot,568929652003217409,positive,positive,positive,85,1,86,0.75,
+one_shot,569676304154554368,positive,positive,Positive,94,1,95,0.66,
+one_shot,568029222574407680,positive,negative,Negative,87,1,88,0.6,
+one_shot,568799486392143872,positive,positive,positive,92,1,93,0.46,
+few_shot,569913595762311168,negative,negative,Negative,230,1,231,0.59,
+few_shot,570215234088116224,negative,negative,Negative,219,1,220,0.51,
+few_shot,568526349565972480,negative,negative,negative,214,1,215,0.57,
+few_shot,568796449863028736,negative,negative,Negative,220,1,221,0.71,
+few_shot,568213769798578176,negative,negative,Negative,215,1,216,0.49,
+few_shot,568177521327509504,negative,negative,negative,206,1,207,0.56,
+few_shot,569226248393662464,negative,negative,negative,211,1,212,0.53,
+few_shot,569555411998613505,negative,negative,Negative,204,1,205,0.69,
+few_shot,570184083692658688,negative,negative,Negative,201,1,202,0.61,
+few_shot,568701051903336448,negative,negative,negative,216,1,217,0.57,
+few_shot,569947476830101504,neutral,neutral,Neutral,219,1,220,0.63,
+few_shot,568077686507229184,neutral,neutral,Neutral,213,1,214,0.52,
+few_shot,568057346607460354,neutral,neutral,Neutral,212,1,213,0.6,
+few_shot,569104886119297024,neutral,positive,Positive,232,1,233,0.5,
+few_shot,569631350304731136,neutral,negative,Negative,222,1,223,0.56,
+few_shot,569125454684278785,neutral,positive,Positive,192,1,193,0.5,
+few_shot,568011935347838977,neutral,neutral,Neutral,225,1,226,0.53,
+few_shot,569667401769459712,neutral,neutral,Neutral,200,1,201,0.61,
+few_shot,569983750798516225,neutral,positive,Positive,210,1,211,0.7,
+few_shot,567799665061576704,neutral,neutral,Neutral,218,1,219,0.56,
+few_shot,568641342869544960,positive,negative,Negative,204,1,205,0.49,
+few_shot,568561924985782272,positive,positive,Positive,201,1,202,0.6,
+few_shot,567828603976597504,positive,positive,positive,215,1,216,0.6,
+few_shot,569603962233622528,positive,negative,negative,216,1,217,0.64,
+few_shot,569662906842750976,positive,positive,positive,223,1,224,0.69,
+few_shot,567713338873118722,positive,neutral,Neutral,201,1,202,0.76,
+few_shot,568929652003217409,positive,positive,Positive,202,1,203,0.71,
+few_shot,569676304154554368,positive,positive,Positive,211,1,212,0.65,
+few_shot,568029222574407680,positive,neutral,Neutral,204,1,205,0.49,
+few_shot,568799486392143872,positive,positive,Positive,209,1,210,0.51,
+role_json,569913595762311168,negative,negative,"```json
+{""sentiment"": ""negative""}
+```",90,11,101,0.75,
+role_json,570215234088116224,negative,negative,"```json
+{""sentiment"": ""negative""}
+```",79,11,90,0.61,
+role_json,568526349565972480,negative,negative,"{""sentiment"": ""negative""}",74,6,80,0.9,
+role_json,568796449863028736,negative,negative,"```json
+{""sentiment"": ""negative""}
+```",80,11,91,0.67,
+role_json,568213769798578176,negative,negative,"{""sentiment"": ""negative""}",75,6,81,0.67,
+role_json,568177521327509504,negative,negative,"```json
+{""sentiment"": ""negative""}
+```",66,11,77,0.63,
+role_json,569226248393662464,negative,negative,"```json
+{""sentiment"": ""negative""}
+```",71,11,82,0.69,
+role_json,569555411998613505,negative,negative,"```json
+{""sentiment"": ""negative""}
+```",64,11,75,0.58,
+role_json,570184083692658688,negative,negative,"```json
+{""sentiment"": ""negative""}
+```",61,11,72,0.66,
+role_json,568701051903336448,negative,negative,"{""sentiment"": ""negative""}",76,6,82,0.78,
+role_json,569947476830101504,neutral,neutral,"{""sentiment"": ""neutral""}",79,6,85,0.47,
+role_json,568077686507229184,neutral,neutral,"```json
+{""sentiment"": ""neutral""}
+```",73,11,84,0.63,
+role_json,568057346607460354,neutral,neutral,"```json
+{""sentiment"": ""neutral""}
+```",72,11,83,0.65,
+role_json,569104886119297024,neutral,neutral,"```json
+{""sentiment"": ""neutral""}
+```",92,11,103,0.51,
+role_json,569631350304731136,neutral,negative,"```json
+{""sentiment"": ""negative""}
+```",82,11,93,1.06,
+role_json,569125454684278785,neutral,positive,"```json
+{""sentiment"": ""positive""}
+```",52,11,63,0.59,
+role_json,568011935347838977,neutral,neutral,"```json
+{""sentiment"": ""neutral""}
+```",85,11,96,0.57,
+role_json,569667401769459712,neutral,positive,"```json
+{""sentiment"": ""positive""}
+```",60,11,71,0.79,
+role_json,569983750798516225,neutral,positive,"{""sentiment"": ""positive""}",70,6,76,0.69,
+role_json,567799665061576704,neutral,neutral,"```json
+{""sentiment"": ""neutral""}
+```",78,11,89,0.53,
+role_json,568641342869544960,positive,neutral,"```json
+{""sentiment"": ""neutral""}
+```",64,11,75,0.53,
+role_json,568561924985782272,positive,positive,"```json
+{""sentiment"": ""positive""}
+```",61,11,72,0.51,
+role_json,567828603976597504,positive,positive,"```json
+{""sentiment"": ""positive""}
+```",75,11,86,0.53,
+role_json,569603962233622528,positive,negative,"```json
+{""sentiment"": ""negative""}
+```",76,11,87,0.48,
+role_json,569662906842750976,positive,positive,"{""sentiment"": ""positive""}",83,6,89,0.57,
+role_json,567713338873118722,positive,neutral,"{""sentiment"": ""neutral""}",61,6,67,0.55,
+role_json,568929652003217409,positive,positive,"```json
+{""sentiment"": ""positive""}
+```",62,11,73,0.63,
+role_json,569676304154554368,positive,positive,"{""sentiment"": ""positive""}",71,6,77,0.9,
+role_json,568029222574407680,positive,negative,"{""sentiment"": ""negative""}",64,6,70,0.5,
+role_json,568799486392143872,positive,positive,"```json
+{""sentiment"": ""positive""}
+```",69,11,80,0.57,
+chain_of_thought,569913595762311168,negative,negative,"Step 1: The tweet describes a chaotic and poorly managed boarding process at a specific airport gate, which causes frustration for the passenger. 
+Step 2: Because the user is complaining about a disorganized situation and tagging the airline to highlight the issue, the overall tone is critical and dissatisfied.
+Final answer: negative",89,64,153,0.91,
+chain_of_thought,570215234088116224,negative,negative,"Step 1: The passenger is experiencing a delay and inconvenience due to a mechanical issue discovered right before takeoff on their connecting flight. 
+Step 2: Additionally, having checked bags during an unexpected delay adds frustration, leading to an overall dissatisfied tone.
+Final answer: negative",78,56,134,0.98,
+chain_of_thought,568526349565972480,negative,negative,"The customer is expressing frustration over broken Wi-Fi and being locked out of the service after wasting several hours. This combination of complaints clearly indicates dissatisfaction with their experience.
+
+Final answer: negative",73,38,111,0.61,
+chain_of_thought,568796449863028736,negative,negative,"Step 1: The passenger is facing a frustrating logistical issue regarding transportation to their car due to a lack of trains. 
+Step 2: This clearly expresses dissatisfaction and anger with the airline's instructions and situation.
+
+Final answer: negative",79,50,129,0.66,
+chain_of_thought,568213769798578176,negative,negative,"Step 1: The user is expressing frustration and annoyance about losing business and being unable to apply for a credit card due to their location. 
+Step 2: These complaints about the airline's partner and regional limitations clearly indicate an unhappy customer experience.
+Final answer: negative",74,57,131,0.66,
+chain_of_thought,568177521327509504,negative,negative,"Step 1: The user is expressing frustration and explicitly stating that the airline is ""bad at your business,"" which clearly indicates strong dissatisfaction. 
+Step 2: Because the tone is hostile and complains about the company's performance, the sentiment is decidedly unfavorable.
+
+Final answer: negative",65,59,124,0.76,
+chain_of_thought,569226248393662464,negative,negative,"Step 1: The tweet highlights frustration about ""unorganized"" lines, ""mass craziness,"" and unmanned ticketing stations at the airport. 
+Step 2: These complaints clearly express dissatisfaction and anger with the airline's service quality. 
+Final answer: negative",70,54,124,0.85,
+chain_of_thought,569555411998613505,negative,negative,"The user expresses dissatisfaction with the airline's customer service, describing the staff as unhelpful and rude. These complaints clearly indicate a feeling of anger and frustration.
+
+Final answer: negative",63,37,100,0.65,
+chain_of_thought,570184083692658688,negative,negative,"Step 1: The user is expressing frustration about future travel plans and explicitly states their intention to switch to a competitor. 
+Step 2: This indicates dissatisfaction with the airline's service, which conveys an unfavorable feeling.
+Final answer: negative",60,51,111,0.86,
+chain_of_thought,568701051903336448,negative,negative,"The customer is expressing frustration about the noisy flight attendants and lack of sleep during the journey. This clearly reflects dissatisfaction with the airline's service.
+Final answer: negative",75,34,109,0.56,
+chain_of_thought,569947476830101504,neutral,neutral,"Step 1: The tweet quotes a playful slang phrase (""on fleek"") used by the airline in a media mention by the New York Times. 
+Step 2: This highlights a fun, culturally relevant moment without expressing any complaints or praise from a customer's personal experience.
+Final answer: neutral",78,63,141,1.04,
+chain_of_thought,568077686507229184,neutral,neutral,"The user is asking a straightforward customer service question about how to credit missing frequent flyer miles to their account. There is no expression of anger, frustration, or strong emotion, making the tone objective and matter-of-fact.
+
+Final answer: neutral",72,50,122,0.69,
+chain_of_thought,568057346607460354,neutral,negative,"The customer is expressing frustration about a delayed response regarding a status match request. This unmet expectation and request for help indicate dissatisfaction with the airline's communication.
+
+Final answer: negative",71,36,107,0.59,
+chain_of_thought,569104886119297024,neutral,neutral,"Step 1: The user mentions a specific flight and family members (kids and grandkids) traveling, which usually implies a personal context rather than a complaint. 
+Step 2: The tone is friendly and sarcastic or warm regarding the large group traveling together, but it does not express any dissatisfaction, anger, or operational failure typical of negative airline tweets.
+Final answer: neutral",91,76,167,0.91,
+chain_of_thought,569631350304731136,neutral,negative,"The user is being sarcastic about the airline failing to upgrade frequent flyers or employees despite having available seats. This sarcasm and complaint clearly indicate dissatisfaction with the airline's service.
+Final answer: negative",81,39,120,0.62,
+chain_of_thought,569125454684278785,neutral,positive,"The tweet expresses excitement about traveling to a destination with JetBlue. This enthusiastic tone indicates a positive sentiment. 
+
+Final answer: positive",51,27,78,0.57,
+chain_of_thought,568011935347838977,neutral,negative,"Step 1: The tweet is asking for urgent help with flights for a two-year-old child battling cancer, which involves high-stress and critical circumstances. 
+Step 2: While the tone is a plea for assistance rather than a direct complaint about the airline's service, the underlying situation is inherently distressing and serious.
+Final answer: negative",84,73,157,0.72,
+chain_of_thought,569667401769459712,neutral,positive,"The tweet uses an enthusiastic hashtag and a playful tone to ask for travel tips. This indicates a favorable and upbeat attitude toward the airline.
+
+Final answer: positive",59,32,91,0.86,
+chain_of_thought,569983750798516225,neutral,positive,"Step 1: The tweet uses a playful metaphor praising the airline's name by comparing their mother's advice to the brand ""Blue"" chips. 
+Step 2: This expresses clear approval and loyalty toward the airline in a lighthearted, complimentary way.
+Final answer: positive",69,59,128,0.79,
+chain_of_thought,567799665061576704,neutral,neutral,"Step 1: The tweet shares a news update about JetBlue adding a new charter flight to Cuba without expressing any personal feelings, praise, or complaints. 
+Step 2: Because it is purely informational and objective in tone, the sentiment is neither favorable nor critical.
+
+Final answer: neutral",77,60,137,0.72,
+chain_of_thought,568641342869544960,positive,negative,"Step 1: The user is playfully complaining that JetBlue ""forgot"" their recent flight together, using the hashtag ""#heartbroken."" 
+Step 2: While framed with a touch of humor, the underlying sentiment expresses dissatisfaction and disappointment with the airline.
+Final answer: negative",63,57,120,0.68,
+chain_of_thought,568561924985782272,positive,positive,"Step 1: The tweet expresses gratitude for receiving a delayed bag and praises the staff as wonderful. 
+Step 2: These expressions of thanks and compliments indicate a favorable and happy experience with the airline. 
+Final answer: positive",60,48,108,0.82,
+chain_of_thought,567828603976597504,positive,positive,"Step 1: The user is praising the airline by describing the flight as ""perfect,"" which indicates a strong positive sentiment. 
+Step 2: The rhetorical question about sun visors is a minor, quirky observation rather than a complaint, leaving the overall tone appreciative and happy.
+Final answer: positive",74,62,136,0.74,
+chain_of_thought,569603962233622528,positive,negative,"The user is being sarcastic about being forced to check their carry-on luggage despite buying travel-sized toiletries. This sarcasm and frustration clearly indicate dissatisfaction with the airline's service.
+
+Final answer: negative",75,41,116,0.63,
+chain_of_thought,569662906842750976,positive,positive,"Step 1: The tweet contains enthusiastic phrases like ""Another great flight"" and expresses gratitude for ""wonderful customer service.""
+Step 2: These remarks clearly indicate satisfaction and appreciation towards the airline's staff and experience.
+Final answer: positive",82,50,132,0.71,
+chain_of_thought,567713338873118722,positive,neutral,"Step 1: The user is asking a straightforward, informational question about flight operations without expressing anger, frustration, or praise. 
+Step 2: Because the tone is purely inquisitive and lacks emotional charge, the sentiment is neither negative nor positive.
+Final answer: neutral",60,55,115,0.62,
+chain_of_thought,568929652003217409,positive,positive,"The tweet praises the airline with phrases like ""Great trip"" and highlights the staff as ""outstanding flight attendants."" This strong expression of satisfaction clearly indicates a positive experience.
+
+Final answer: positive",61,38,99,0.63,
+chain_of_thought,569676304154554368,positive,positive,"The tweet praises the airline for providing ""awesome customer service"" and giving a warm cookie to the user's wife. These expressions of gratitude and satisfaction clearly indicate a favorable experience.
+
+Final answer: positive",70,41,111,0.72,
+chain_of_thought,568029222574407680,positive,negative,"Step 1: The user mentions a delay in departure (""boarding now but have yet to depart""), which is typically a source of frustration. 
+Step 2: However, the tone includes sarcasm or genuine annoyance combined with a sarcastic ""Thanks for the response"" regarding past communication, leaning towards dissatisfaction.
+Final answer: negative",63,66,129,0.8,
+chain_of_thought,568799486392143872,positive,positive,"Step 1: The tweet contains explicit words of gratitude, specifically ""Thanks for offering this service, guys!"" directed at the airline. 
+Step 2: Expressing thanks and appreciation clearly indicates a favorable and happy customer experience.
+Final answer: positive",68,52,120,0.68,
