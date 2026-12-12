@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="100%" role="img" aria-label="Project in numbers">
+  <g>
+    <rect x="12" y="14" width="272" height="122" rx="16" fill="#FFFFFF" stroke="#CFE2F7" stroke-width="2"/>
+    <rect x="12" y="14" width="272" height="9" rx="4" fill="#7FB3E6"/>
+    <text x="148" y="82" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="46" font-weight="800" fill="#24364B">30</text>
+    <text x="148" y="114" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#4A6078">held-out test tweets</text>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.000;0.312;1" dur="1.6s" fill="freeze"/>
+  </g>
+  <g>
+    <rect x="308" y="14" width="272" height="122" rx="16" fill="#FFFFFF" stroke="#CFE2F7" stroke-width="2"/>
+    <rect x="308" y="14" width="272" height="9" rx="4" fill="#9ED9B5"/>
+    <text x="444" y="82" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="46" font-weight="800" fill="#24364B">5</text>
+    <text x="444" y="114" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#4A6078">prompting techniques</text>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.075;0.387;1" dur="1.6s" fill="freeze"/>
+  </g>
+  <g>
+    <rect x="604" y="14" width="272" height="122" rx="16" fill="#FFFFFF" stroke="#CFE2F7" stroke-width="2"/>
+    <rect x="604" y="14" width="272" height="9" rx="4" fill="#F6C79B"/>
+    <text x="740" y="82" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="46" font-weight="800" fill="#24364B">0.70</text>
+    <text x="740" y="114" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#4A6078">best accuracy so far</text>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.150;0.462;1" dur="1.6s" fill="freeze"/>
+  </g>
+  <g>
+    <rect x="900" y="14" width="272" height="122" rx="16" fill="#FFFFFF" stroke="#CFE2F7" stroke-width="2"/>
+    <rect x="900" y="14" width="272" height="9" rx="4" fill="#C9B6E8"/>
+    <text x="1036" y="82" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="46" font-weight="800" fill="#24364B">4</text>
+    <text x="1036" y="114" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#4A6078">app tabs, settings on the left</text>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.225;0.537;1" dur="1.6s" fill="freeze"/>
+  </g>
+</svg>

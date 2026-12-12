@@ -22,13 +22,13 @@
   <rect x="845" y="75" width="135" height="70" rx="12" fill="#DFF5E6" stroke="#7FB3E6" stroke-width="2"/>
   <text x="912" y="107" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="14" font-weight="700" fill="#24364B">Saved files</text>
   <text x="912" y="127" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="12" fill="#4A6078">data/ + experiments/</text>
-  <circle r="7" cy="110" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
+  <circle r="7" cx="30" cy="110" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
     <animate attributeName="cx" values="30;950" dur="6s" begin="0s" repeatCount="indefinite"/>
   </circle>
-  <circle r="7" cy="110" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
+  <circle r="7" cx="30" cy="110" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
     <animate attributeName="cx" values="30;950" dur="6s" begin="2s" repeatCount="indefinite"/>
   </circle>
-  <circle r="7" cy="110" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
+  <circle r="7" cx="30" cy="110" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
     <animate attributeName="cx" values="30;950" dur="6s" begin="4s" repeatCount="indefinite"/>
   </circle>
   <text x="495" y="180" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="14" fill="#4A6078">Your key stays in .env and is never sent anywhere except to Google.</text>

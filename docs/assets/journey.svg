@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="100%" role="img" aria-label="The seven tasks of the project">
+  <rect width="1200" height="170" rx="18" fill="#FFFFFF" stroke="#CFE2F7"/>
+  <line x1="90" y1="90" x2="1110" y2="90" stroke="#7FB3E6" stroke-width="4" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="1.6s" repeatCount="indefinite"/></line>
+  <circle cx="90" cy="90" r="26" fill="#EAF3FC" stroke="#7FB3E6" stroke-width="3">
+    <animate attributeName="r" values="26;30;26" dur="1.4s" begin="0.0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="90" y="98" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#24364B">1</text>
+  <text x="90" y="145" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#24364B">Setup</text>
+  <circle cx="260" cy="90" r="26" fill="#DFF5E6" stroke="#7FB3E6" stroke-width="3">
+    <animate attributeName="r" values="26;30;26" dur="1.4s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+  <text x="260" y="98" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#24364B">2</text>
+  <text x="260" y="145" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#24364B">Concepts</text>
+  <circle cx="430" cy="90" r="26" fill="#FFF6D9" stroke="#7FB3E6" stroke-width="3">
+    <animate attributeName="r" values="26;30;26" dur="1.4s" begin="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="430" y="98" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#24364B">3</text>
+  <text x="430" y="145" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#24364B">Gemini</text>
+  <circle cx="600" cy="90" r="26" fill="#F3ECFA" stroke="#7FB3E6" stroke-width="3">
+    <animate attributeName="r" values="26;30;26" dur="1.4s" begin="2.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="600" y="98" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#24364B">4</text>
+  <text x="600" y="145" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#24364B">Prompting</text>
+  <circle cx="770" cy="90" r="26" fill="#FDE3E3" stroke="#7FB3E6" stroke-width="3">
+    <animate attributeName="r" values="26;30;26" dur="1.4s" begin="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="770" y="98" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#24364B">5</text>
+  <text x="770" y="145" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#24364B">Parameters</text>
+  <circle cx="940" cy="90" r="26" fill="#EAF3FC" stroke="#7FB3E6" stroke-width="3">
+    <animate attributeName="r" values="26;30;26" dur="1.4s" begin="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="940" y="98" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#24364B">6</text>
+  <text x="940" y="145" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#24364B">AI tools</text>
+  <circle cx="1110" cy="90" r="26" fill="#DFF5E6" stroke="#7FB3E6" stroke-width="3">
+    <animate attributeName="r" values="26;30;26" dur="1.4s" begin="5.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1110" y="98" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#24364B">7</text>
+  <text x="1110" y="145" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="16" fill="#24364B">App</text>
+  <circle r="9" cx="-20" cy="90" fill="#F2B94B" stroke="#FFFFFF" stroke-width="2">
+    <animate attributeName="cx" values="90;1110" dur="6.3s" repeatCount="indefinite"/></circle>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="100%" role="img" aria-label="Footer">
+  <defs><clipPath id="fc"><rect width="1200" height="140" rx="18"/></clipPath></defs>
+  <g clip-path="url(#fc)">
+    <rect width="1200" height="140" fill="#F4F9FE"/>
+    <path d="M0 70 Q 150 40 300 70 T 600 70 T 900 70 T 1200 70 T 1500 70 T 1800 70 T 2100 70 T 2400 70 L2400 140 L0 140 Z" fill="#7FB3E6" opacity="0.2"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="14s" repeatCount="indefinite"/></path>
+    <path d="M0 70 Q 150 40 300 70 T 600 70 T 900 70 T 1200 70 T 1500 70 T 1800 70 T 2100 70 T 2400 70 L2400 140 L0 140 Z" fill="#9ED9B5" opacity="0.25" transform="translate(0 14)"><animateTransform attributeName="transform" type="translate" from="-1200 14" to="0 14" dur="10s" repeatCount="indefinite"/></path>
+  </g>
+  <text x="600" y="52" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#24364B">Built as part of the Generative AI course at Red &amp; White Skill Education</text>
+  <text x="600" y="84" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="17" fill="#4A6078" opacity="1">Thank you for reviewing this project!
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.4;0.5;0.9;1" dur="8s" repeatCount="indefinite"/></text>
+  <text x="600" y="84" text-anchor="middle" font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size="17" fill="#4A6078" opacity="0">★ Star the repo if you found it useful ★
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4;0.5;0.9;1" dur="8s" repeatCount="indefinite"/></text>
+</svg>
