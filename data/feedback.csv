@@ -1,0 +1,3 @@
+time,rater,technique,prompt_version,tweet,prediction,rating,comment
+2026-12-12 11:43:54,me,playground:free_prompt,v1,Write a short tagline for a friendly airline.,"**""Your warmest welcome in the sky.""**",4,4
+2026-12-12 11:46:04,me,zero_shot,v1,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi,negative,4,5
