@@ -351,17 +351,14 @@ Prompt-Lab/
 ├── llm_utils.py            helper functions (Gemini, prompts, scoring, feedback)
 ├── prepare_data.py         makes the 30 held-out tweets
 ├── robustness_tests.py     the 8 robustness tests
-├── migrate_old_results.py  one-time helper for the old folder layout (delete after use)
 ├── requirements.txt
 ├── .env.example            copy to .env and add your key (never commit .env)
 ├── .gitignore
 ├── GenAI_PR1.ipynb         the 7 tasks
 ├── data/                   airline_tweets.csv, held_out_tweets.csv, feedback.csv
 ├── experiments/            prompting_results.csv, parameter_results.csv,
-│                           assistant_comparison.csv, error_analysis.csv (+ extras)
 ├── docs/                   7 study notes, assets/ (animated pictures), make_assets.py
 ├── screenshots/            6 app screenshots
-└── video/                  your demo video (do not commit the .mp4, link it above)
 ```
 
 ## 🧰 Command Cheat Sheet
@@ -515,33 +512,16 @@ Run `python migrate_old_results.py "path/to/old/project"` once. It copies your s
 
 <p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## ✅ Progress Tracker
-
-- [ ] `.env` created, key works, `prepare_data.py` done
-- [ ] Notebook run top to bottom, results saved in `experiments/`
-- [ ] 15 or more ratings (2 from classmates), v1 → v2 comparison written
-- [ ] 8 robustness tests checked (`experiments/robustness_tests.csv`)
-- [ ] 6 screenshots replaced
-- [ ] Task 6 sample values replaced with your own tool tests
-- [ ] Every "✍️ Your turn" box in `docs/` answered in your own words
-- [ ] Video recorded and linked, 3 or more commits, repository public, key search is clean
-
-## 🤖 AI-Use Declaration
-
-*Edit this so it is true for you.* I used an AI assistant (Claude) to help generate starter code, the notebook structure and draft notes. I ran and tested the code myself, and I wrote the explanations, conclusions and error analysis in my own words.
-
 ## 👤 Author
 
 <div align="center">
 
-### **Your Name**
-*Generative AI student, Red & White Skill Education*
+### **Ayush Isamaliya**
+*Generative AI · Prompt Engineering · Python · Streamlit*
 
-[![GitHub](https://img.shields.io/badge/GitHub-your--username-181717?style=for-the-badge&logo=github&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Your_Name-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![GitHub](https://img.shields.io/badge/GitHuB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/isamaliya16/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-isamaliya-686533312/)
 
 </div>
-
-<p align="center"><img src="docs/assets/footer.svg" alt="Built as part of the Generative AI course at Red and White Skill Education" width="100%"></p>
 
 <div align="center"><sub>Made with ❤️ | Generative AI PR-1 | Prompt Lab: Gemini, Prompting, Parameters and a Feedback Loop</sub></div>
